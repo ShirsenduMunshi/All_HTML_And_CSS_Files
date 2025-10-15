@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infi Photo | Photographer Dashboard</title>
+    <link rel="stylesheet" href="styles/photographers-dashboard.css" />
+  </head>
+  <body>
+    <!-- Dashboard Container Card -->
+    <div class="dashboard-container">
+      <!-- Dashboard Content (White Section) -->
+      <div class="dashboard-content">
+        <div class="text-center mb-8">
+          <h1 class="logo-text">Infi Photo</h1>
+          <h2 class="main-title">Photographer Dashboard</h2>
+          <p class="subtitle mt-1">Manage your photoshoots and client links</p>
+        </div>
+
+        <!-- 1. Upload Photos Section -->
+        <section class="mb-8">
+          <div class="section-header">
+            <!-- Cloud Upload Icon SVG -->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"
+              />
+            </svg>
+            <span>Upload Photos</span>
+          </div>
+
+          <!-- File Drag and Drop Zone -->
+          <div class="file-upload-zone">
+            <!-- Upload Arrow Icon SVG -->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"
+              />
+            </svg>
+            <p class="upload-text">Drag & drop or select photos to upload</p>
+            <div class="file-input-wrapper">
+              <label for="file-upload"> Choose files </label>
+              <input
+                type="file"
+                id="file-upload"
+                name="files[]"
+                multiple
+                accept="image/*"
+              />
+              <span class="file-chosen-text">No file chosen</span>
+            </div>
+          </div>
+
+          <!-- Input Fields for Shoot Details -->
+          <form>
+            <div class="input-group">
+              <label for="photographer-name" class="input-label"
+                >Photographer Name</label
+              >
+              <input
+                type="text"
+                id="photographer-name"
+                placeholder="Name"
+                class="text-input"
+                value="Name"
+              />
+            </div>
+
+            <div class="input-group">
+              <label for="contact-number" class="input-label"
+                >Contact Number</label
+              >
+              <input
+                type="tel"
+                id="contact-number"
+                placeholder="Contact Number"
+                class="text-input"
+                value="Contact Number"
+              />
+            </div>
+
+            <div class="input-group">
+              <label for="shoot-type" class="input-label"
+                >Photoshoot Type</label
+              >
+              <select id="shoot-type" class="select-input">
+                <option>Wedding</option>
+                <option>Birthday</option>
+                <option>Portrait</option>
+                <option>Event</option>
+              </select>
+            </div>
+
+            <!-- Action Buttons -->
+            <button type="submit" class="btn btn-upload">
+              <!-- Cloud Upload Icon SVG -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M7 16a4 4 0 01-.886-7.854 5.5 5.5 0 0110.707.254A4 4 0 0120 16a4 4 0 01-4 4H7a4 4 0 01-4-4z"
+                />
+              </svg>
+              Upload
+            </button>
+            <button type="reset" class="btn btn-reset">
+              <!-- Refresh/Reset Icon SVG -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M4 4v5h5M20 20v-5h-5"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M14.049 14.049a8 8 0 01-11.314 0l-1.5-1.5M22.451 9.951a8 8 0 00-11.314 0l-1.5-1.5"
+                />
+              </svg>
+              Reset
+            </button>
+          </form>
+        </section>
+
+        <!-- 2. Manage Shoot Links Section -->
+        <section>
+          <div class="section-header">
+            <!-- Link Icon SVG -->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101M16.172 5.828a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101"
+              />
+            </svg>
+            <span>Manage Shoot Links</span>
+          </div>
+
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Shoot Name</th>
+                  <th>Client Phone</th>
+                  <th>Shoot Link</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>WeddingShoot-Anna</td>
+                  <td>+91 80902</td>
+                  <td><a href="#" class="link-text">Link</a></td>
+                  <td>
+                    <!-- Trash/Delete Icon SVG -->
+                    <svg
+                      class="action-icon delete-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                    >
+                      <polyline points="3 6 5 6 21 6" />
+                      <path
+                        d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"
+                      />
+                    </svg>
+                    <!-- Send/Share Icon SVG -->
+                    <svg
+                      class="action-icon send-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"
+                      />
+                    </svg>
+                  </td>
+                </tr>
+                <tr>
+                  <td>WeddingShoot-Priya</td>
+                  <td>+91 40902</td>
+                  <td><a href="#" class="link-text">Link</a></td>
+                  <td>
+                    <!-- Trash/Delete Icon SVG -->
+                    <svg
+                      class="action-icon delete-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                    >
+                      <polyline points="3 6 5 6 21 6" />
+                      <path
+                        d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"
+                      />
+                    </svg>
+                    <!-- Send/Share Icon SVG -->
+                    <svg
+                      class="action-icon send-icon"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"
+                      />
+                    </svg>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Bottom Icon -->
+        <div class="text-center">
+          <!-- Camera/Photographer Icon SVG -->
+          <svg
+            class="bottom-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+          >
+            <circle cx="12" cy="13" r="3" />
+            <path
+              d="M18.8 4.2a2 2 0 0 0-2.8 0L15 5.2l-1.8-1a2 2 0 0 0-2.8 0L9 5.2 7.2 4.2a2 2 0 0 0-2.8 0L4 5.2V19c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2V5.2l-.2-.1z"
+            />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,310 @@
+/*
+ * Infi Photo - index.css
+ * Fully Responsive Stylesheet
+ */
+
+/* ================== */
+/* CSS Variables & Global Resets */
+/* ================== */
+
+:root {
+  /* Colors */
+  --primary-color: #000000; /* Black for text and main elements */
+  --secondary-color: #ffffff; /* White for backgrounds */
+  --accent-color: #a0a0a0; /* Light gray for secondary text/borders */
+  --dark-section-bg: #1f1f1f; /* Dark background for the feature section */
+  --button-hover-bg: #333333;
+
+  /* Typography */
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  --heading-font-weight: 700;
+  --body-font-weight: 400;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  line-height: 1.6;
+  color: var(--primary-color);
+  background-color: var(--secondary-color);
+}
+
+h1, h2, h3 {
+  font-weight: var(--heading-font-weight);
+}
+
+/* Base button styling */
+button {
+  cursor: pointer;
+  padding: 10px 20px;
+  border: 1px solid var(--primary-color);
+  background-color: transparent;
+  color: var(--primary-color);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  border-radius: 4px; /* Slight roundness */
+}
+
+button:hover {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+}
+
+/* ================== */
+/* Header & Navigation */
+/* ================== */
+
+header {
+  border-bottom: 1px solid #e0e0e0; /* Subtle separator */
+  padding: 15px 5%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px; /* Center content on larger screens */
+  margin: 0 auto;
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+  font-weight: var(--heading-font-weight);
+  margin: 0;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* Specific button styles for the navigation */
+.buttons button {
+  padding: 8px 15px;
+  font-size: 0.85rem;
+  border: none;
+  background-color: transparent;
+  color: var(--primary-color);
+}
+
+.buttons button:hover {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border-radius: 4px;
+}
+
+/* Style the 'Admin' / 'Sign In' button to match the image's style (if different) */
+.buttons button:last-child {
+  border: 1px solid var(--primary-color); /* Give it a border */
+  padding: 8px 15px;
+}
+
+/* Hide sign-in button on small screens (can be placed in a burger menu) */
+@media (max-width: 600px) {
+  .buttons button:nth-child(3) {
+    display: none;
+  }
+}
+
+/* ================== */
+/* Hero Section */
+/* ================== */
+
+.hero {
+  text-align: center;
+  padding: 80px 5% 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-content h2 {
+  font-size: clamp(2rem, 5vw, 3rem); /* Responsive font size */
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-content p {
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  color: var(--accent-color);
+  margin-bottom: 40px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-content button {
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 25px;
+  margin: 5px;
+}
+
+/* Style the primary action button differently */
+.hero-content button:first-of-type {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border-color: var(--primary-color);
+}
+
+.hero-content button:first-of-type:hover {
+  background-color: var(--button-hover-bg);
+  color: var(--secondary-color);
+  border-color: var(--button-hover-bg);
+}
+
+/* ================== */
+/* Features Section */
+/* ================== */
+
+.features {
+  background-color: var(--dark-section-bg);
+  color: var(--secondary-color);
+  padding: 60px 5% 100px;
+}
+
+.features h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 50px;
+  color: var(--secondary-color);
+  display: none; /* Hide the h2 'Features' title to match the image's clean look */
+}
+
+.feature-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature-item {
+  background-color: #2b2b2b; /* Slightly lighter dark background for the cards */
+  padding: 30px;
+  border-radius: 8px;
+  flex: 1 1 300px; /* Allows cards to be flexible but maintain a minimum width */
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+/* Style the feature blocks to match the look in the image */
+.feature-item h3 {
+  font-size: 1.2rem;
+  margin-top: 20px; /* Space after the placeholder circle */
+  margin-bottom: 10px;
+  color: var(--secondary-color);
+}
+
+/* Placeholder for the circle in the image (using a pseudo-element) */
+.feature-item::before {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 40px;
+  background-color: var(--secondary-color); /* White circle */
+  border-radius: 50%;
+  margin-bottom: 15px; /* Space between circle and text */
+}
+
+.feature-item p {
+  font-size: 1rem;
+  color: #cccccc; /* Lighter text for contrast */
+}
+
+/* Media Query for 3-column layout (as seen in the image) */
+@media (min-width: 900px) {
+  /* This targets the three main blocks in the middle of the dark section */
+  .feature-list:not(:has(.feature-item:nth-child(4))) {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+  }
+}
+
+/* Media Query for the 4-feature list you have in the HTML structure */
+@media (min-width: 768px) and (max-width: 1200px) {
+  .feature-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ================== */
+/* Footer */
+/* ================== */
+
+footer {
+  text-align: center;
+  padding: 40px 5%;
+  background-color: #f5f5f5; /* Light gray background */
+  color: var(--primary-color);
+  font-size: 0.9rem;
+}
+
+footer h3 {
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+footer p:last-child {
+  margin-top: 15px;
+  font-size: 0.8rem;
+  color: var(--accent-color);
+}
+
+/* ================== */
+/* Mobile Responsiveness */
+/* ================== */
+
+@media (max-width: 768px) {
+  header {
+    padding: 10px 5%;
+  }
+
+  .logo h1 {
+    font-size: 1.2rem;
+  }
+
+  .buttons button {
+    font-size: 0.75rem;
+    padding: 6px 10px;
+  }
+
+  .hero {
+    padding-top: 60px;
+    padding-bottom: 30px;
+  }
+
+  .hero-content h2 {
+    font-size: 2rem;
+  }
+
+  .hero-content button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .features {
+    padding: 40px 5% 60px;
+  }
+
+  .feature-item {
+    flex-basis: 100%; /* Stack features on top of each other */
+  }
+}

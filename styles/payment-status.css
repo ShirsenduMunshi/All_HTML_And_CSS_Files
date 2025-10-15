@@ -1,0 +1,290 @@
+
+
+      :root {
+        /* Colors based on the Grayscale Payment Design */
+        --background-light: #f3f4ff; /* Lighter background */
+        --card-background: #e5e5e5; /* Inner light gray cards */
+        --text-dark: #1f2937;
+        --text-medium: #4b5563;
+        --primary-success: #4caf50; /* Green for success */
+        --button-primary: #6b7280; /* Download Button (Gray) */
+        --button-hover: #4b5563;
+        --divider-color: #d1d5db;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: var(--background-light);
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+        padding: 2rem 1rem;
+      }
+
+      .main-container {
+        width: 100%;
+        max-width: 900px; /* Consistent width */
+      }
+
+      /* --- Header --- */
+      .page-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 2rem;
+        border-bottom: 1px solid var(--divider-color);
+        padding-bottom: 1rem;
+      }
+
+      .back-link {
+        font-size: 1rem;
+        color: var(--text-dark);
+        text-decoration: none;
+        font-weight: 500;
+        padding-right: 2rem;
+        position: relative;
+      }
+
+      .back-link::before {
+        content: "←";
+        position: absolute;
+        left: -0.8rem;
+        font-size: 1.2rem;
+        font-weight: bold;
+      }
+
+      .header-title {
+        font-size: 1.8rem;
+        font-weight: 600;
+        color: var(--text-dark);
+      }
+
+      /* --- Main Status Section --- */
+      .status-section {
+        text-align: center;
+        margin-bottom: 2.5rem;
+      }
+
+      .logo-placeholder {
+        width: 120px;
+        height: 40px;
+        background-color: #ccc; /* Placeholder for logo */
+        margin: 0 auto 1.5rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 600;
+        font-size: 1rem;
+        border-radius: 0.5rem;
+      }
+
+      .main-status-title {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--text-dark);
+        margin-bottom: 0.5rem;
+      }
+
+      .status-subtitle {
+        font-size: 1rem;
+        color: var(--text-medium);
+        max-width: 500px;
+        margin: 0 auto;
+      }
+
+      /* --- Content Layout (Two Columns) --- */
+      .content-layout {
+        display: grid;
+        grid-template-columns: 2fr 1.5fr; /* Adjusted for better card balance */
+        gap: 1.5rem;
+      }
+
+      /* --- Card Styling --- */
+      .card {
+        background-color: var(--card-background);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        height: fit-content;
+      }
+
+      /* --- Order Summary Card --- */
+      .order-summary-details .summary-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1rem;
+      }
+
+      .order-summary-details .order-id {
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--text-dark);
+      }
+
+      .order-summary-details .paid-tag {
+        background-color: var(--primary-success);
+        color: white;
+        padding: 0.2rem 0.6rem;
+        border-radius: 0.5rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+      }
+
+      .order-item-detail {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-top: 1px solid var(--divider-color);
+        padding-top: 1rem;
+        margin-top: 1rem;
+      }
+
+      .item-title-info {
+        text-align: left;
+      }
+
+      .item-title-info h4 {
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin-bottom: 0.25rem;
+      }
+
+      .item-title-info p {
+        font-size: 0.85rem;
+        color: var(--text-medium);
+        line-height: 1.4;
+      }
+
+      .item-price {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--text-dark);
+      }
+
+      /* --- Download Card --- */
+      .download-card .section-heading {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin-bottom: 1.5rem;
+      }
+
+      .photo-count {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--text-dark);
+        margin-bottom: 0.25rem;
+      }
+
+      .download-status {
+        font-size: 0.9rem;
+        color: var(--text-medium);
+        margin-bottom: 1.5rem;
+      }
+
+      .btn-download {
+        width: 100%;
+        padding: 0.75rem;
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        font-weight: 600;
+        color: white;
+        background-color: var(--button-primary);
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.15s ease;
+        margin-bottom: 1.5rem;
+      }
+
+      .btn-download:hover {
+        background-color: var(--button-hover);
+      }
+
+      .download-list {
+        list-style: none;
+        padding-left: 0;
+        text-align: left;
+        font-size: 0.9rem;
+        color: var(--text-medium);
+      }
+
+      .download-list li {
+        margin-bottom: 0.5rem;
+        padding-left: 1.2rem;
+        position: relative;
+      }
+
+      .download-list li::before {
+        content: "•";
+        color: var(--text-dark);
+        font-weight: bold;
+        position: absolute;
+        left: 0;
+      }
+
+      /* --- Your Photos Card --- */
+      .photos-card {
+        grid-column: 1 / -1; /* Span full width below */
+      }
+
+      .photos-card .section-heading {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin-bottom: 0.5rem;
+        text-align: left;
+      }
+
+      .photos-card .photo-hint {
+        font-size: 0.9rem;
+        color: var(--text-medium);
+        margin-bottom: 1.5rem;
+        text-align: left;
+      }
+
+      .photo-thumbnails {
+        display: flex;
+        gap: 1rem;
+      }
+
+      .thumb-placeholder {
+        width: 120px;
+        height: 80px;
+        background-color: #d1d5db; /* Placeholder for images */
+        border-radius: 0.5rem;
+      }
+
+      /* --- Responsiveness --- */
+      @media (max-width: 768px) {
+        .content-layout {
+          grid-template-columns: 1fr; /* Single column layout on mobile */
+          gap: 1.5rem;
+        }
+        .photos-card {
+          grid-column: auto; /* Remove full span on mobile */
+        }
+      }
+
+      @media (max-width: 480px) {
+        .header-title {
+          font-size: 1.5rem;
+        }
+        .main-status-title {
+          font-size: 1.5rem;
+        }
+        .card {
+          padding: 1rem;
+          border-radius: 0.75rem;
+        }
+        .thumb-placeholder {
+          width: 90px;
+          height: 60px;
+        }
+      }

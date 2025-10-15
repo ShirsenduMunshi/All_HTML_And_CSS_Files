@@ -1,0 +1,154 @@
+
+        /* CSS File Contents Start */
+        
+        :root {
+            /* Colors based on the Admin Sign-in Grayscale Design */
+            --background-light: #f3f4f6; /* Light gray background */
+            --card-background: #fff; /* White card background */
+            --card-border: #e5e7eb;
+            --primary-button: #1f2937; /* Black/Dark Gray Sign In Button */
+            --primary-button-hover: #374151;
+            --secondary-button: #9ca3af; /* Medium Gray Back to Home Button */
+            --secondary-button-hover: #6b7280;
+            --text-dark: #1f2937;
+            --text-medium: #4b5563;
+            --input-border: #d1d5db;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--background-light); 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1rem;
+        }
+        
+        /* The Card Container Styling - Based on previous desktop sizing */
+        .form-container {
+            width: 100%;
+            max-width: 400px; 
+            margin: auto;
+            border-radius: 1.5rem; 
+            background-color: var(--card-background);
+            border: 1px solid var(--card-border);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem 2rem 1.5rem; 
+            text-align: center;
+        }
+        
+        /* Icon Placeholder */
+        .icon-placeholder {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 1.5rem;
+            background-color: var(--card-background); /* Matches the card background */
+            border-radius: 0.5rem;
+            border: 1px solid var(--card-border);
+            box-shadow: 0 0 0 1px var(--input-border);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .icon-placeholder svg {
+            width: 30px;
+            height: 30px;
+            color: var(--text-medium);
+        }
+
+        /* Typography */
+        .main-title { 
+            font-size: 1.8rem; 
+            font-weight: 700; 
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+        .subtitle { 
+            font-size: 0.95rem; 
+            color: var(--text-medium);
+            margin-bottom: 2rem;
+        }
+        
+        /* Input Groups */
+        .input-group {
+            text-align: left;
+            margin-bottom: 1.5rem;
+        }
+
+        .input-label { 
+            display: block; 
+            font-size: 1rem; 
+            font-weight: 500; 
+            color: var(--text-dark); 
+            margin-bottom: 0.4rem; 
+        }
+
+        .text-input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            font-size: 1rem;
+            color: var(--text-dark);
+            border: 1px solid var(--input-border);
+            border-radius: 0.5rem;
+            outline: none;
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .text-input:focus {
+            border-color: var(--primary-button);
+            box-shadow: 0 0 0 1px var(--primary-button);
+        }
+
+        /* Buttons */
+        .btn {
+            width: 100%;
+            padding: 0.75rem; 
+            border-radius: 0.75rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: background-color 0.15s ease;
+            cursor: pointer;
+            border: none;
+            margin-bottom: 1rem;
+        }
+
+        /* Primary Button (Black/Dark Gray) */
+        .btn-primary {
+            background-color: var(--primary-button);
+            color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-button-hover);
+        }
+        
+        /* Secondary Button (Medium Gray) */
+        .btn-secondary {
+            background-color: var(--secondary-button);
+            color: white;
+            /* Match the flattened look in the design */
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--secondary-button-hover);
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 480px) {
+            .form-container {
+                padding: 2rem 1rem 1rem;
+                border-radius: 1rem;
+            }
+            .main-title { font-size: 1.5rem; }
+            .subtitle { margin-bottom: 1.5rem; }
+            .btn { font-size: 1rem; }
+        }

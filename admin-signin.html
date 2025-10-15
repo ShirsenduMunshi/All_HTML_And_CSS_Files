@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infi Photo | Admin Sign In</title>
+    <link rel="stylesheet" href="styles/admin-signin.css" />
+  </head>
+  <body>
+    <!-- Form Container Card -->
+    <div class="form-container">
+      <!-- Icon Placeholder (The blank box above the title) -->
+      <div class="icon-placeholder">
+        <!-- Key/Lock Icon SVG as placeholder content -->
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M15 7a2 2 0 012 2v5a2 2 0 01-2 2H9a2 2 0 01-2-2V9a2 2 0 012-2h6zM13 13h-2v-2h2v2z"
+          />
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M12 22a10 10 0 100-20 10 10 0 000 20z"
+          />
+        </svg>
+      </div>
+
+      <h2 class="main-title">Admin Access</h2>
+      <p class="subtitle">Sign in to access the admin dashboard</p>
+
+      <!-- Form Fields -->
+      <form>
+        <div class="input-group">
+          <label for="username" class="input-label">User Name</label>
+          <input
+            type="text"
+            id="username"
+            placeholder="Enter User Name"
+            class="text-input"
+            required
+          />
+        </div>
+
+        <div class="input-group">
+          <label for="password" class="input-label">Password</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter Password"
+            class="text-input"
+            required
+          />
+        </div>
+
+        <!-- Sign In Button (Black/Dark Gray) -->
+        <button type="submit" class="btn btn-primary">Sign In</button>
+
+        <!-- Back to Home Button (Medium Gray) -->
+        <button type="button" class="btn btn-secondary">Back to Home</button>
+      </form>
+    </div>
+  </body>
+</html>

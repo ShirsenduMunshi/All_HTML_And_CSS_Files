@@ -1,0 +1,250 @@
+        
+        :root {
+            /* Colors based on the Admin Dashboard Grayscale Design */
+            --background-dark: #121212; /* Very dark background */
+            --content-area-dark: #1f1f1f; /* Slightly lighter dark for main content area */
+            --card-background: #2c2c2c; /* Card/Data box background */
+            --text-light: #f5f5f5; /* Light text for dark background */
+            --text-medium: #b0b0b0; /* Subdued text */
+            --active-tab: #f5f5f5;
+            --inactive-tab: #757575;
+            --primary-highlight: #4caf50; /* Green-ish highlight for Active/Revenue */
+            --inactive-status: #ff9800; /* Orange-ish for InActive */
+            --logout-button: #555555;
+            --table-header: #333333;
+            --table-row-even: #2c2c2c;
+            --table-row-odd: #1f1f1f;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--background-dark); 
+            color: var(--text-light);
+            min-height: 100vh;
+        }
+
+        .dashboard-layout {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.5rem 1rem;
+        }
+
+        /* --- Top Header & Log Out --- */
+        .top-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 0 1.5rem 0;
+        }
+
+        .welcome-text {
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: var(--text-medium);
+        }
+
+        .logout-btn {
+            padding: 0.5rem 1rem;
+            background-color: var(--logout-button);
+            color: var(--text-light);
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        
+        .logout-btn:hover {
+            background-color: #666666;
+        }
+
+        /* --- Tab Navigation --- */
+        .tab-navigation {
+            background-color: var(--content-area-dark);
+            border-radius: 0.75rem;
+            display: flex;
+            padding: 0.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+        }
+
+        .tab-btn {
+            flex-grow: 1;
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: center;
+            transition: background-color 0.2s, color 0.2s;
+            background-color: transparent;
+            color: var(--inactive-tab);
+            border: none;
+        }
+
+        .tab-btn.active {
+            background-color: var(--card-background); /* White card appearance from design */
+            color: var(--active-tab);
+        }
+        
+        .tab-btn:hover:not(.active) {
+            color: var(--text-light);
+        }
+
+
+        /* --- Key Metrics Grid --- */
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .metric-card {
+            background-color: var(--card-background);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            text-align: left;
+        }
+
+        .metric-title {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text-medium);
+            margin-bottom: 0.5rem;
+        }
+
+        .metric-value {
+            font-size: 2.2rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+        
+        /* Highlight specific metric */
+        .metric-revenue .metric-value {
+            color: var(--primary-highlight);
+        }
+
+        /* --- Management Table Section --- */
+        .management-section {
+            background-color: var(--content-area-dark);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Table Styling */
+        .photographers-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 0.5rem; /* Space between rows */
+        }
+
+        .photographers-table thead th {
+            text-align: left;
+            padding: 0.75rem 1rem;
+            background-color: var(--table-header);
+            font-weight: 600;
+            color: var(--text-medium);
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+        
+        /* Round the table header corners */
+        .photographers-table thead tr {
+            display: table-row; /* Ensure full width */
+        }
+        .photographers-table thead th:first-child { border-top-left-radius: 0.5rem; }
+        .photographers-table thead th:last-child { border-top-right-radius: 0.5rem; }
+        
+        /* Table Body Rows */
+        .photographers-table tbody tr {
+            border-radius: 0.5rem;
+            overflow: hidden;
+            transition: background-color 0.2s;
+        }
+
+        .photographers-table tbody tr:nth-child(even) {
+            background-color: var(--table-row-even);
+        }
+
+        .photographers-table tbody tr:nth-child(odd) {
+            background-color: var(--table-row-odd);
+        }
+
+        .photographers-table tbody td {
+            padding: 1rem;
+            font-size: 0.95rem;
+        }
+        
+        /* Style for the Status column */
+        .status-active {
+            color: var(--primary-highlight);
+            font-weight: 600;
+        }
+
+        .status-inactive {
+            color: var(--inactive-status);
+            font-weight: 600;
+        }
+        
+        /* Mobile Adjustments for Table */
+        @media (max-width: 768px) {
+            .photographers-table {
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+                /* Reset table-spacing for better horizontal scrolling view */
+                border-spacing: 0;
+            }
+
+            .photographers-table thead {
+                display: none; /* Hide header on small screens */
+            }
+
+            .photographers-table tbody, .photographers-table tr, .photographers-table td {
+                display: block;
+                width: 100%;
+            }
+            
+            .photographers-table tbody tr {
+                margin-bottom: 1rem;
+                padding: 0.75rem 0;
+            }
+
+            .photographers-table tbody td {
+                padding: 0.25rem 1rem;
+                text-align: right;
+                position: relative;
+            }
+            
+            /* Use ::before to display column header for context */
+            .photographers-table tbody td::before {
+                content: attr(data-label);
+                position: absolute;
+                left: 1rem;
+                font-weight: 600;
+                color: var(--text-medium);
+                text-transform: uppercase;
+            }
+        }
+        
+        /* Mobile Adjustments for Metrics */
+        @media (max-width: 480px) {
+            .welcome-text { font-size: 1.25rem; }
+            .metric-value { font-size: 2rem; }
+            .dashboard-layout { padding: 1rem 0.5rem; }
+        }

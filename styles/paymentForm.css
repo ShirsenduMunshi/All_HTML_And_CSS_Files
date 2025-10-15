@@ -1,0 +1,260 @@
+
+      :root {
+        /* Colors based on the Grayscale Payment Design */
+        --background-light: #f3f4ff; /* Lighter background */
+        --card-background: #e5e5e5; /* Inner light gray cards */
+        --text-dark: #1f2937;
+        --text-medium: #4b5563;
+        --input-border: #d1d5db;
+        --input-focus: #1f2937;
+        --button-primary: #6b7280; /* Complete Payment Button */
+        --button-hover: #4b5563;
+        --divider-color: #d1d5db;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: var(--background-light);
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+        padding: 2rem 1rem;
+      }
+
+      .main-container {
+        width: 100%;
+        max-width: 900px; /* Wider container for the two-column layout */
+      }
+
+      /* --- Header --- */
+      .page-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 2rem;
+        border-bottom: 1px solid var(--divider-color);
+        padding-bottom: 1rem;
+      }
+
+      .back-link {
+        font-size: 1rem;
+        color: var(--text-dark);
+        text-decoration: none;
+        font-weight: 500;
+        padding-right: 2rem;
+        position: relative;
+      }
+
+      .back-link::before {
+        content: "←";
+        position: absolute;
+        left: -0.8rem;
+        font-size: 1.2rem;
+        font-weight: bold;
+      }
+
+      .header-title {
+        font-size: 1.8rem;
+        font-weight: 600;
+        color: var(--text-dark);
+      }
+
+      /* --- Main Content Layout (Two Columns) --- */
+      .content-layout {
+        display: grid;
+        grid-template-columns: 2fr 1fr; /* Two-thirds for left, one-third for right */
+        gap: 1.5rem;
+      }
+
+      .left-column {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+
+      /* --- Card & Section Styling --- */
+      .card,
+      .summary-card {
+        background-color: var(--card-background);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+      }
+
+      .section-heading {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin-bottom: 1.5rem;
+      }
+
+      /* --- Input Fields --- */
+      .input-group {
+        margin-bottom: 1rem;
+      }
+
+      .input-label {
+        display: block;
+        font-size: 1rem;
+        color: var(--text-dark);
+        font-weight: 500;
+        margin-bottom: 0.4rem;
+      }
+
+      .text-input {
+        width: 100%;
+        padding: 0.8rem 1rem;
+        font-size: 1rem;
+        color: var(--text-dark);
+        border: 1px solid var(--input-border);
+        border-radius: 0.5rem;
+        outline: none;
+        background-color: #fff;
+        transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      }
+
+      .text-input:focus {
+        border-color: var(--input-focus);
+        box-shadow: 0 0 0 1px var(--input-focus);
+      }
+
+      /* Group for Expiry Date and CVV */
+      .input-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+
+      /* Contact Information Hint Text */
+      .hint-text {
+        font-size: 0.85rem;
+        color: var(--text-medium);
+        margin-top: 0.5rem;
+        display: block;
+      }
+
+      /* --- Right Column: Order Summary --- */
+      .summary-card {
+        background-color: var(--card-background);
+        height: fit-content;
+        text-align: center;
+      }
+
+      .summary-card .section-heading {
+        margin-bottom: 1rem;
+      }
+
+      .order-total-value {
+        font-size: 2.5rem;
+        font-weight: 700;
+        line-height: 1.2;
+        color: var(--text-dark);
+      }
+
+      .order-total-subtitle {
+        font-size: 1rem;
+        color: var(--text-medium);
+        margin-bottom: 1.5rem;
+      }
+
+      /* Complete Payment Button */
+      .btn-complete {
+        width: 100%;
+        padding: 0.75rem;
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        font-weight: 600;
+        color: white;
+        background-color: var(--button-primary);
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.15s ease;
+        margin-bottom: 1.5rem;
+      }
+
+      .btn-complete:hover {
+        background-color: var(--button-hover);
+      }
+
+      /* Security Features List */
+      .security-list {
+        list-style: none;
+        padding-left: 0;
+        text-align: left;
+        font-size: 0.9rem;
+        color: var(--text-medium);
+      }
+
+      .security-list li {
+        margin-bottom: 0.5rem;
+        padding-left: 1.2rem;
+        position: relative;
+      }
+
+      .security-list li::before {
+        content: "•";
+        color: var(--text-dark);
+        font-weight: bold;
+        position: absolute;
+        left: 0;
+      }
+
+      /* --- Pay By UPI Card --- */
+      .upi-card {
+        background-color: var(--card-background);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        text-align: center;
+      }
+
+      .upi-icons {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 1rem;
+      }
+
+      .upi-icon-placeholder {
+        width: 50px;
+        height: 50px;
+        background-color: #d1d5db; /* Placeholder circles */
+        border-radius: 50%;
+      }
+
+      /* --- Responsiveness --- */
+      @media (max-width: 768px) {
+        .content-layout {
+          grid-template-columns: 1fr; /* Single column layout on mobile */
+          gap: 1.5rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .page-header {
+          padding-bottom: 0.5rem;
+        }
+        .header-title {
+          font-size: 1.5rem;
+        }
+        .card,
+        .summary-card,
+        .upi-card {
+          padding: 1rem;
+          border-radius: 0.75rem;
+        }
+        .order-total-value {
+          font-size: 2rem;
+        }
+        .input-row {
+          grid-template-columns: 1fr; /* Stack Expiry Date and CVV vertically */
+        }
+        .upi-icon-placeholder {
+          width: 40px;
+          height: 40px;
+        }
+      }

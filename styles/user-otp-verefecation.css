@@ -1,0 +1,264 @@
+      :root {
+        /* Colors */
+        --primary-blue: #007bff; /* Base blue for logo text (Infi Photo) */
+        --primary-purple: #6d28d9; /* Main button color */
+        --hover-purple: #5b21aa;
+        --background-dark: #555;
+        --text-dark: #1f2937;
+        --text-medium: #4b5563;
+        --otp-border: #bbdefb; /* Light blue border for OTP inputs */
+        --otp-active-border: #42a5f5; /* Medium blue for active OTP input */
+        --timer-background: #f1f1f1;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: var(--background-dark);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 1rem;
+      }
+
+      /* The Card Container Styling - Larger for PC */
+      .form-container {
+        width: 100%;
+        max-width: 450px;
+        margin: auto;
+        border-radius: 1.5rem; /* Increased corner radius */
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        padding: 2.5rem 2rem 1.5rem; /* Inner padding */
+        text-align: center;
+      }
+
+      /* Typography */
+      .logo-text {
+        font-size: 2.2rem;
+        font-weight: 700;
+        color: var(--primary-blue); /* Light blue color for 'Infi Photo' */
+        margin-bottom: 0.25rem;
+      }
+      .subtitle {
+        font-size: 1.1rem;
+        color: var(--text-medium);
+        margin-bottom: 1.5rem;
+      }
+      .title-main {
+        font-size: 1.8rem;
+        font-weight: 800;
+        color: var(--text-dark);
+        margin-bottom: 1.5rem;
+      }
+      .instruction-text {
+        font-size: 0.9rem;
+        color: var(--text-medium);
+        margin-bottom: 1.5rem;
+      }
+
+      /* Verification Icon Placeholder */
+      .verification-icon {
+        width: 60px;
+        height: 60px;
+        margin: 0 auto 1.5rem;
+      }
+
+      /* Icon (Placeholder for the green/blue icon in the image) */
+      .icon-placeholder {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        /* Gradient close to the image's icon */
+        background: linear-gradient(135deg, #00c6ff, #00e0a8);
+        border: 4px solid white;
+        box-shadow: 0 0 0 2px #00e0a8;
+      }
+
+      /* Phone Number Input Group */
+      .phone-input-group {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .phone-input-field {
+        flex-grow: 1;
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+        color: var(--text-dark);
+        border: 1px solid #ccc;
+        border-radius: 0.5rem;
+        outline: none;
+        text-align: left;
+        transition: border-color 0.15s ease;
+      }
+
+      .phone-input-field:focus {
+        border-color: var(--primary-blue);
+      }
+
+      /* Send OTP Button */
+      .btn-send-otp {
+        flex-shrink: 0;
+        padding: 0.75rem 1rem;
+        background-color: var(--primary-purple);
+        color: white;
+        border: none;
+        border-radius: 0.5rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.15s ease;
+      }
+
+      .btn-send-otp:hover {
+        background-color: var(--hover-purple);
+      }
+
+      /* Timer and Instructions */
+      .timer-line {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .timer-display {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 1rem;
+        color: var(--text-dark);
+      }
+
+      .timer-box {
+        background-color: var(--timer-background);
+        padding: 0.25rem 0.5rem;
+        border-radius: 4px;
+        font-weight: 600;
+        min-width: 40px;
+        text-align: center;
+      }
+
+      .timer-icon {
+        width: 1.2rem;
+        height: 1.2rem;
+        color: var(--text-medium);
+      }
+
+      /* OTP Input Boxes */
+      .otp-inputs {
+        display: flex;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-bottom: 2rem;
+      }
+
+      .otp-input {
+        width: 40px; /* Fixed width for OTP box */
+        height: 55px; /* Fixed height for visual consistency */
+        text-align: center;
+        font-size: 1.5rem;
+        font-weight: 600;
+        border: 2px solid var(--otp-border);
+        border-radius: 0.5rem;
+        outline: none;
+        caret-color: var(--primary-purple);
+        transition: border-color 0.15s ease;
+      }
+
+      .otp-input:focus {
+        border-color: var(--otp-active-border);
+      }
+
+      /* Adjustments for the flashing cursor look (as seen in the image's last box) */
+      .otp-input:last-child {
+        /* This is just a visual cue replication, functional cursor is default */
+      }
+
+      /* Verify OTP Button */
+      .btn {
+        width: 100%;
+        padding: 0.75rem;
+        border-radius: 0.75rem;
+        font-size: 1.125rem;
+        font-weight: 600;
+        transition: background-color 0.15s ease;
+        cursor: pointer;
+        outline: none;
+      }
+
+      .btn-verify {
+        background-color: var(--primary-purple);
+        color: white;
+        border: none;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        margin-bottom: 1rem;
+      }
+
+      .btn-verify:hover {
+        background-color: var(--hover-purple);
+      }
+
+      /* Resend Link */
+      .resend-text {
+        font-size: 0.9rem;
+        color: var(--text-dark);
+        margin-bottom: 2rem;
+      }
+
+      .resend-link {
+        color: var(--primary-purple);
+        font-weight: 500;
+        text-decoration: none;
+        cursor: pointer;
+      }
+
+      .resend-link:hover {
+        text-decoration: underline;
+      }
+
+      /* Bottom Icon */
+      .bottom-icon {
+        width: 3rem;
+        height: 3rem;
+        color: var(--text-medium);
+      }
+
+      /* Mobile Responsiveness */
+      @media (max-width: 480px) {
+        .form-container {
+          padding: 1.5rem 1rem 1rem;
+          border-radius: 1rem;
+        }
+        .logo-text {
+          font-size: 1.8rem;
+        }
+        .subtitle {
+          font-size: 1rem;
+        }
+        .title-main {
+          font-size: 1.5rem;
+        }
+
+        .phone-input-group {
+          flex-direction: column;
+        }
+        .phone-input-field,
+        .btn-send-otp {
+          width: 100%;
+          margin-top: 0.5rem;
+        }
+        .otp-input {
+          width: 40px;
+          height: 50px;
+          font-size: 1.3rem;
+        }
+      }

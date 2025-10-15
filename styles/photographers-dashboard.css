@@ -1,0 +1,324 @@
+
+
+      :root {
+        /* Colors based on the provided designs */
+        --primary-blue: #007bff; /* Logo color */
+        --primary-purple: #6d28d9; /* Upload/Verify button color */
+        --hover-purple: #5b21aa;
+        --reset-red: #ef4444; /* Reset button color (approximation) */
+        --background-dark: #555;
+        --text-dark: #1f2937;
+        --text-medium: #4b5563;
+        --header-green: #38a169; /* Dark green for the top card gradient */
+        --header-dark: #1e352d; /* Darker green gradient stop */
+        --divider-color: #e0e0e0;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: var(--background-dark);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 1rem;
+      }
+
+      /* The Card Container Styling - Larger for PC */
+      .dashboard-container {
+        width: 100%;
+        max-width: 600px; /* Wider max-width for a dashboard feel */
+        margin: auto;
+        border-radius: 1.5rem;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        overflow: hidden;
+        background: linear-gradient(
+          180deg,
+          var(--header-green) 0%,
+          var(--header-dark) 10%,
+          #fff 10%,
+          #fff 100%
+        );
+        padding-top: 50px; /* Space for the header band */
+      }
+
+      /* White Inner Content Area */
+      .dashboard-content {
+        background-color: #fff;
+        padding: 2.5rem 2rem 1.5rem;
+        border-radius: 0 0 1.5rem 1.5rem;
+      }
+
+      /* Typography */
+      .text-center {
+        text-align: center;
+      }
+      .mt-1 {
+        margin-top: 0.25rem;
+      }
+      .mb-2 {
+        margin-bottom: 0.5rem;
+      }
+      .mb-8 {
+        margin-bottom: 2rem;
+      }
+
+      .logo-text {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--primary-blue);
+        margin-bottom: 0.25rem;
+      }
+      .main-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--text-dark);
+      }
+      .subtitle {
+        font-size: 0.9rem;
+        color: var(--text-medium);
+        margin-bottom: 1.5rem;
+      }
+      .section-header {
+        display: flex;
+        align-items: center;
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin-bottom: 1rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 1px solid var(--divider-color);
+      }
+      .section-header svg {
+        width: 1.25rem;
+        height: 1.25rem;
+        margin-right: 0.5rem;
+        color: var(--primary-purple);
+      }
+
+      /* Input Groups */
+      .input-group {
+        margin-bottom: 1rem;
+      }
+
+      .input-label {
+        display: block;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--text-medium);
+        margin-bottom: 0.4rem;
+      }
+
+      .text-input,
+      .select-input {
+        width: 100%;
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+        color: var(--text-dark);
+        border: 1px solid #d1d5db;
+        border-radius: 0.5rem;
+        outline: none;
+        transition: border-color 0.15s ease;
+        appearance: none; /* For select box consistency */
+      }
+
+      .text-input:focus,
+      .select-input:focus {
+        border-color: var(--primary-purple);
+        box-shadow: 0 0 0 2px rgba(109, 40, 217, 0.2);
+      }
+
+      /* File Upload Area (Drag & Drop Zone) */
+      .file-upload-zone {
+        border: 2px dashed #93c5fd;
+        border-radius: 0.75rem;
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        text-align: center;
+        background-color: #f8fafc;
+      }
+
+      .file-upload-zone svg {
+        width: 3rem;
+        height: 3rem;
+        color: var(--primary-purple);
+        margin-bottom: 0.5rem;
+      }
+
+      .upload-text {
+        font-size: 0.9rem;
+        color: var(--text-medium);
+        margin-bottom: 0.75rem;
+      }
+
+      .file-input-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .file-input-wrapper label {
+        background-color: var(--text-medium);
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 0.5rem;
+        cursor: pointer;
+        font-size: 0.875rem;
+        font-weight: 500;
+        transition: background-color 0.15s ease;
+      }
+
+      .file-input-wrapper label:hover {
+        background-color: var(--text-dark);
+      }
+
+      .file-input-wrapper input[type="file"] {
+        display: none; /* Hide the default input */
+      }
+
+      .file-chosen-text {
+        font-size: 0.875rem;
+        color: var(--text-medium);
+        margin-left: 0.5rem;
+      }
+
+      /* Buttons */
+      .btn {
+        width: 100%;
+        padding: 0.75rem;
+        border-radius: 0.75rem;
+        font-size: 1rem;
+        font-weight: 600;
+        transition: background-color 0.15s ease, box-shadow 0.15s ease;
+        cursor: pointer;
+        border: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 0.75rem;
+      }
+
+      .btn svg {
+        width: 1.25rem;
+        height: 1.25rem;
+        margin-right: 0.5rem;
+      }
+
+      .btn-upload {
+        background-color: var(--primary-purple);
+        color: white;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .btn-upload:hover {
+        background-color: var(--hover-purple);
+      }
+
+      .btn-reset {
+        background-color: var(--reset-red);
+        color: white;
+      }
+
+      .btn-reset:hover {
+        background-color: #b91c1c; /* Darker red on hover */
+      }
+
+      /* Management Table */
+      .table-container {
+        overflow-x: auto;
+        margin-top: 1rem;
+        margin-bottom: 2rem;
+        border: 1px solid #e5e7eb;
+        border-radius: 0.5rem;
+      }
+
+      .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.9rem;
+        min-width: 400px; /* Ensure table is readable on small screens */
+      }
+
+      .data-table th,
+      .data-table td {
+        padding: 0.75rem;
+        text-align: left;
+        border-bottom: 1px solid #f3f4f6;
+      }
+
+      .data-table th {
+        background-color: #f9fafb;
+        color: var(--text-dark);
+        font-weight: 600;
+      }
+
+      .data-table td {
+        color: var(--text-medium);
+        background-color: white;
+      }
+
+      .data-table tr:hover td {
+        background-color: #fefefe;
+      }
+
+      .link-text {
+        color: var(--primary-blue);
+        text-decoration: none;
+        font-weight: 500;
+        cursor: pointer;
+      }
+
+      .action-icon {
+        cursor: pointer;
+        width: 1.25rem;
+        height: 1.25rem;
+        margin: 0 0.25rem;
+        display: inline-block;
+      }
+
+      .delete-icon {
+        color: var(--reset-red);
+      }
+
+      .send-icon {
+        color: var(--header-green);
+      }
+
+      /* Bottom Icon */
+      .bottom-icon {
+        width: 3.5rem;
+        height: 3.5rem;
+        color: var(--text-medium);
+        margin-top: 1rem;
+      }
+
+      /* Mobile Responsiveness */
+      @media (max-width: 640px) {
+        .dashboard-content {
+          padding: 1.5rem 1rem 1rem;
+        }
+        .main-title {
+          font-size: 1.3rem;
+        }
+        .subtitle {
+          margin-bottom: 1rem;
+        }
+        .section-header {
+          font-size: 1rem;
+        }
+        .btn {
+          font-size: 0.95rem;
+        }
+        .data-table th,
+        .data-table td {
+          padding: 0.5rem;
+        }
+      }
+
+      /* CSS File Contents End */

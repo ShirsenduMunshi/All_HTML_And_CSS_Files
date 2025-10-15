@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infi Photo | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="styles/admin-dashboard.css" />
+  </head>
+  <body>
+    <div class="dashboard-layout">
+      <!-- Top Header: Title and Logout -->
+      <header class="top-header">
+        <div class="welcome-text">Welcome Back Admin</div>
+        <button class="logout-btn">Log out</button>
+      </header>
+
+      <!-- Main Dashboard Title (separate from the welcome message) -->
+      <h1
+        style="
+          font-size: 2.2rem;
+          font-weight: 700;
+          margin-bottom: 2rem;
+          color: var(--text-light);
+        "
+      >
+        Admin Dashboard
+      </h1>
+
+      <!-- Tab Navigation (Photographers / Users) -->
+      <nav class="tab-navigation">
+        <button class="tab-btn active">Photographers</button>
+        <button class="tab-btn">Users</button>
+      </nav>
+
+      <!-- Key Metrics Grid -->
+      <section class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-title">Total Photographers</div>
+          <div class="metric-value">4</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-title">Active Photographers</div>
+          <div class="metric-value">3</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-title">Total Users</div>
+          <div class="metric-value">5</div>
+        </div>
+        <div class="metric-card metric-revenue">
+          <div class="metric-title">Total Revenue</div>
+          <div class="metric-value">10,000</div>
+        </div>
+      </section>
+
+      <!-- Photographers Management Table -->
+      <section class="management-section">
+        <h2 class="section-title">Photographers Management</h2>
+
+        <div class="table-wrapper">
+          <table class="photographers-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Contact</th>
+                <th>Join Date</th>
+                <th>Shoots</th>
+                <th>Status</th>
+                <th>Last Login</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Data Row 1 (Active) -->
+              <tr>
+                <td data-label="Name">Surya</td>
+                <td data-label="Contact">+91 9848695861</td>
+                <td data-label="Join Date">30-05-2024</td>
+                <td data-label="Shoots">46</td>
+                <td data-label="Status">
+                  <span class="status-active">Active</span>
+                </td>
+                <td data-label="Last Login">18-09-2025</td>
+              </tr>
+
+              <!-- Data Row 2 (Active) -->
+              <tr>
+                <td data-label="Name">AShok</td>
+                <td data-label="Contact">+91 9848695861</td>
+                <td data-label="Join Date">30-05-2024</td>
+                <td data-label="Shoots">79</td>
+                <td data-label="Status">
+                  <span class="status-active">Active</span>
+                </td>
+                <td data-label="Last Login">18-09-2025</td>
+              </tr>
+
+              <!-- Data Row 3 (Active) -->
+              <tr>
+                <td data-label="Name">Rajesh</td>
+                <td data-label="Contact">+91 9848695861</td>
+                <td data-label="Join Date">30-05-2024</td>
+                <td data-label="Shoots">21</td>
+                <td data-label="Status">
+                  <span class="status-active">Active</span>
+                </td>
+                <td data-label="Last Login">18-09-2025</td>
+              </tr>
+
+              <!-- Data Row 4 (InActive) -->
+              <tr>
+                <td data-label="Name">Ashok</td>
+                <td data-label="Contact">+91 9848695861</td>
+                <td data-label="Join Date">30-05-2024</td>
+                <td data-label="Shoots">08</td>
+                <td data-label="Status">
+                  <span class="status-inactive">InActive</span>
+                </td>
+                <td data-label="Last Login">30-05-2024</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

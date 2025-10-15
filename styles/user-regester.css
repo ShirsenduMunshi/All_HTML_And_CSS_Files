@@ -1,0 +1,205 @@
+      :root {
+        --primary-purple: #6d28d9;
+        --hover-purple: #5b21aa;
+        --green-header: #10b981;
+        --green-dark: #1e352d;
+        --background-dark: #555;
+        --text-dark: #1f2937;
+        --text-medium: #4b5563;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: var(--background-dark);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 1rem;
+      }
+
+      .form-container {
+        width: 100%;
+        max-width: 450px; /* Increased max-width for desktop view */
+        margin: auto;
+        border-radius: 1rem;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        overflow: hidden; /* To contain the gradient */
+        /* Custom green gradient matching the top bar of the card */
+        background: linear-gradient(
+          180deg,
+          var(--green-header) 0%,
+          var(--green-dark) 25%,
+          #fff 25%,
+          #fff 100%
+        );
+        padding-top: 50px; /* Space for the green header band */
+      }
+
+      .form-content {
+        background-color: #fff;
+        padding: 2.5rem 2rem 1.5rem; /* Increased padding */
+        border-radius: 0 0 1rem 1rem;
+      }
+
+      /* Typography */
+      .text-center {
+        text-align: center;
+      }
+      .mb-8 {
+        margin-bottom: 2rem;
+      }
+      .mt-1 {
+        margin-top: 0.25rem;
+      }
+      .mt-6 {
+        margin-top: 1.5rem;
+      }
+
+      .title-main {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--text-dark);
+      }
+      .subtitle {
+        font-size: 0.875rem;
+        color: var(--text-medium);
+      }
+      .label {
+        display: block;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--text-medium);
+        margin-bottom: 0.25rem;
+      }
+
+      /* Input Fields */
+      .input-group {
+        margin-bottom: 1.25rem;
+      }
+
+      .input-wrapper {
+        display: flex;
+        align-items: center;
+        border: 1px solid #d1d5db;
+        border-radius: 0.5rem;
+        transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      }
+
+      .input-wrapper:focus-within {
+        border-color: var(--primary-purple);
+        box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.2);
+      }
+
+      .input-field {
+        flex-grow: 1;
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+        color: var(--text-dark);
+        border: none;
+        background-color: transparent;
+        outline: none;
+      }
+
+      .icon-wrapper {
+        width: 3rem;
+        height: 3rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+      }
+
+      .input-wrapper .icon {
+        width: 1.25rem;
+        height: 1.25rem;
+        color: var(--text-medium);
+        fill: none;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      #toggle-password {
+        cursor: pointer;
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 50%;
+        margin-right: 0.5rem;
+        transition: background-color 0.15s ease;
+      }
+
+      #toggle-password:hover {
+        background-color: #f3f4f6;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 0.75rem; /* Increased padding */
+        border-radius: 0.75rem;
+        font-size: 1.125rem;
+        font-weight: 600;
+        transition: background-color 0.15s ease, box-shadow 0.15s ease;
+        cursor: pointer;
+        outline: none;
+      }
+
+      .btn-primary {
+        background-color: var(--primary-purple);
+        color: white;
+        border: none;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        margin-bottom: 1rem;
+      }
+
+      .btn-primary:hover {
+        background-color: var(--hover-purple);
+      }
+
+      .btn-secondary {
+        background-color: white;
+        color: var(--text-dark);
+        border: 2px solid #d1ddff;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+        margin-bottom: 1rem;
+      }
+
+      .btn-secondary:hover {
+        background-color: #f9fafb;
+      }
+
+      .link-text {
+        font-size: 0.875rem;
+        color: var(--text-medium);
+        margin-bottom: 1rem;
+      }
+
+      .link-text a {
+        color: var(--primary-purple);
+        font-weight: 500;
+        text-decoration: none;
+        cursor: pointer;
+      }
+
+      .link-text a:hover {
+        text-decoration: underline;
+      }
+
+      .small-link {
+        font-size: 0.75rem;
+        color: var(--primary-purple);
+        font-weight: 500;
+        cursor: pointer;
+      }
+
+      .photographer-icon {
+        width: 3rem;
+        height: 3rem;
+        color: var(--text-medium);
+      }
